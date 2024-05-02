@@ -1,4 +1,4 @@
-Player Warps is a system that allows players to create their own personalized areas, whether for shops, chill-out spots, or to showcase cosmetics. Here's a list of available commands (permissions nodes excluded):
+Player Warps is a system that allows players to create their own personalized areas, whether for shops, chill-out spots, or to showcase cosmetics. Here's a list of available commands:
 
 * /pw help: Displays the command menu. 📋
 * /pw <warp>: Teleports to the specified player warp. 🌐
