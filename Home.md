@@ -1,0 +1,1 @@
+Welcome to the MineWoods SMP Wiki! Here, you can find commands, information, and features ranging from Chunk Claiming to Furniture and Auctions.
